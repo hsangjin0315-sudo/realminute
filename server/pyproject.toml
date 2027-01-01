@@ -10,7 +10,7 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["pytest==8.4.2"]
 captions-google = ["google-cloud-speech==2.41.0"]
-connector-mcp = ["mcp==1.30.0"]
+connector-mcp = ["mcp==2.4.1"]
 hwpx = ["Pillow==13.0.0"]
 phone-link = ["cryptography==51.0.1"]
 

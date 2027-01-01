@@ -12,7 +12,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest==8.4.2"]
-postgres = ["psycopg[binary]==3.3.9"]
+postgres = ["psycopg[binary]==3.3.11"]
 
 [project.scripts]
 realminute-connect = "realminute_connect.server:main"

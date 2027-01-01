@@ -1,0 +1,239 @@
+/* RealMinute — 디자인 토큰과 공용 부품 스타일.
+   층 순서: 내부 포털에서만 들어오는 옛 portal.css(legacy)는 Tailwind 기본값(base)보다 뒤라
+   포털 머리글이 그대로 보인다. 그 뒤 app-reset이 portal.css의 전역 요소 규칙(h1·p 여백,
+   main 안쪽 여백 등)을 #app 안에서만 되돌리고, 부품·유틸리티가 마지막에 이긴다.
+   portal-legacy.css도 같은 순서를 먼저 선언한다(먼저 선언된 순서가 정본). */
+@layer reset, theme, base, legacy, app-reset, components, utilities;
+@import "./typography.css";
+@import "tailwindcss" source(none);
+@import "@astryxdesign/core/astryx.css";
+@import "./ui/notice-frame.css";
+@source "./**/*.{ts,tsx}";
+@source not "./**/*.test.ts";
+@source inline("@container collapse not-sr-only isolation-auto block! contents flow-root inline! inline-grid");
+@source inline("inline-table list-item table-caption table-cell table-column table-column-group");
+@source inline("table-footer-group table-header-group table-row table-row-group shrink grow border-collapse");
+@source inline("translate-none scale-3d touch-pinch-zoom columns-2 space-y-reverse space-x-reverse divide-x");
+@source inline("divide-y divide-y-reverse self-end self-start rounded-s rounded-ss rounded-e rounded-se");
+@source inline("rounded-ee rounded-es rounded-t rounded-l rounded-tl rounded-r rounded-tr rounded-b");
+@source inline("rounded-br rounded-bl border-x border-s border-e border-bs border-be border-r border-l");
+@source inline("bg-repeat mask-no-clip mask-repeat text-wrap text-clip text-ellipsis capitalize lowercase");
+@source inline("normal-case italic not-italic diagonal-fractions lining-nums oldstyle-nums ordinal");
+@source inline("proportional-nums slashed-zero stacked-fractions normal-nums no-underline overline");
+@source inline("antialiased subpixel-antialiased shadow ring! inset-ring outline drop-shadow filter!");
+@source inline("backdrop-blur backdrop-grayscale backdrop-invert backdrop-sepia backdrop-filter ease-in");
+@source inline("ease-in-out ease-out divide-x-reverse ring-inset");
+
+:root {
+  --app-top: 0px;
+  color-scheme: light dark;
+  --c-canvas: light-dark(#ffffff, #09090b);
+  --c-surface: light-dark(#fafafa, #111113);
+  --c-raised: light-dark(#ffffff, #18181b);
+  --c-hover: light-dark(#f4f4f5, #1f1f23);
+  --c-press: light-dark(#e4e4e7, #27272a);
+  --c-line: light-dark(rgb(0 0 0 / 0.08), rgb(255 255 255 / 0.08));
+  --c-line-strong: light-dark(rgb(0 0 0 / 0.15), rgb(255 255 255 / 0.16));
+  --c-fg: light-dark(#18181b, #f4f4f5);
+  --c-fg-muted: light-dark(#71717a, #a1a1aa);
+  --c-fg-faint: light-dark(#a1a1aa, #71717a);
+  --c-inverse: light-dark(#18181b, #f4f4f5);
+  --c-inverse-fg: light-dark(#fafafa, #18181b);
+  --c-brand: light-dark(oklch(0.52 0.11 168), oklch(0.78 0.12 168));
+  --c-brand-soft: light-dark(oklch(0.96 0.03 168), oklch(0.28 0.05 168));
+  --c-rec: light-dark(oklch(0.58 0.21 25), oklch(0.68 0.19 25));
+  --c-rec-soft: light-dark(oklch(0.96 0.03 25), oklch(0.28 0.07 25));
+  --c-warn: light-dark(oklch(0.7 0.15 70), oklch(0.8 0.14 75));
+  --c-warn-soft: light-dark(oklch(0.97 0.04 85), oklch(0.3 0.06 75));
+  --c-danger: light-dark(oklch(0.55 0.2 27), oklch(0.7 0.17 25));
+  /* 접속자 색(lib/live-core.ts personColor). 녹음 빨강(25)·brand(168)과 겹치지 않는 색상각. 글자는 canvas 색이라
+     라이트는 어둡게, 다크는 밝게 둔다. */
+  --c-p0: light-dark(oklch(0.52 0.17 260), oklch(0.8 0.13 260));
+  --c-p1: light-dark(oklch(0.52 0.17 145), oklch(0.8 0.13 145));
+  --c-p2: light-dark(oklch(0.52 0.17 50), oklch(0.8 0.13 50));
+  --c-p3: light-dark(oklch(0.52 0.17 305), oklch(0.8 0.13 305));
+  --c-p4: light-dark(oklch(0.52 0.17 350), oklch(0.8 0.13 350));
+  --c-p5: light-dark(oklch(0.52 0.17 220), oklch(0.8 0.13 220));
+  --c-p6: light-dark(oklch(0.52 0.17 85), oklch(0.8 0.13 85));
+  --c-p7: light-dark(oklch(0.52 0.17 115), oklch(0.8 0.13 115));
+}
+:root:has(#app[data-features~="app-header"]):not([data-theme]),
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+.astryx-workspace {
+  --color-background-card: var(--c-surface);
+  --color-background-surface: var(--c-surface);
+  --color-border: var(--c-line);
+  --color-text-primary: var(--c-fg);
+  --color-text-secondary: var(--c-fg-muted);
+}
+
+.rm-chat-composer div:has(> div > [data-unused-chat-footer]) {
+  display: none;
+}
+
+@theme inline {
+  --font-sans: var(--rm-font-sans);
+  --font-mono: var(--rm-font-mono);
+
+  --color-canvas: var(--c-canvas);
+  --color-surface: var(--c-surface);
+  --color-raised: var(--c-raised);
+  --color-hover: var(--c-hover);
+  --color-press: var(--c-press);
+  --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
+  --color-fg: var(--c-fg);
+  --color-fg-muted: var(--c-fg-muted);
+  --color-fg-faint: var(--c-fg-faint);
+  --color-inverse: var(--c-inverse);
+  --color-inverse-fg: var(--c-inverse-fg);
+  --color-brand: var(--c-brand);
+  --color-brand-soft: var(--c-brand-soft);
+  --color-rec: var(--c-rec);
+  --color-rec-soft: var(--c-rec-soft);
+  --color-warn: var(--c-warn);
+  --color-warn-soft: var(--c-warn-soft);
+  --color-danger: var(--c-danger);
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+
+  --shadow-xs: 0 1px 2px rgb(0 0 0 / 0.04);
+  --shadow-pop: 0 0 0 1px var(--c-line), 0 8px 24px rgb(0 0 0 / 0.08), 0 2px 6px rgb(0 0 0 / 0.04);
+
+  --animate-pulse-dot: pulse-dot 1.6s ease-in-out infinite;
+  --animate-in-pop: in-pop 140ms cubic-bezier(0.2, 0.9, 0.3, 1);
+  --animate-in-fade: in-fade 140ms ease-out;
+}
+
+@keyframes pulse-dot { 50% { opacity: 0.35; } }
+@keyframes in-fade { from { opacity: 0; } }
+@keyframes in-pop { from { opacity: 0; scale: 0.97; } }
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; -webkit-text-size-adjust: 100%; height: 100%; }
+  /* 한국어는 어절 단위로 줄을 바꾼다(음절 중간 끊김 방지). 긴 경로·주소는 넘칠 때만 끊는다. */
+  body { font-family: var(--font-sans); background: var(--c-canvas); color: var(--c-fg); font-size: var(--rm-size-body); line-height: var(--rm-leading-body);
+    word-break: keep-all; overflow-wrap: break-word; }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+  ::selection { background: var(--c-brand-soft); }
+  h1, h2, h3 { letter-spacing: -0.015em; text-wrap: balance; }
+  p { text-wrap: pretty; }
+}
+
+@layer app-reset {
+  #app :where(h1, h2, h3, h4, h5, h6, p) { margin: 0; font-size: inherit; font-weight: inherit; line-height: inherit; }
+  #app :where(main) { padding: 0; }
+  #app :where(svg) { display: inline-block; }
+}
+
+/* portal.css의 overflow-x:hidden은 sticky(목록·대화 패널)를 막는다. clip은 막지 않는다. */
+html, body { overflow-x: clip; height: 100%; }
+/* iOS 러버밴드가 고정 독을 밀어내므로 스크롤 체인을 끊는다. */
+*, *::before, *::after { overscroll-behavior: none; }
+
+@layer components {
+  /* 회의록 본문(서버가 sanitize한 HTML). 문서처럼 읽히게 행간·폭을 잡는다. */
+  .notice-slot {
+    font-size: var(--rm-size-reading);
+    width: 100%;
+    max-width: 72ch;
+  }
+  .minutes-doc {
+    font-size: var(--rm-size-reading);
+    line-height: var(--rm-leading-reading);
+    color: var(--c-fg);
+    max-width: 72ch;
+    & h1 { font-size: var(--rm-size-title); font-weight: var(--rm-weight-document-heading); margin: 0 0 16px; line-height: 1.35; }
+    & h2 { font-size: var(--rm-size-section); font-weight: var(--rm-weight-document-heading); margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--c-line); }
+    /* 머리글을 보기에서 뺀 문서는 첫 절 제목이 맨 위에 온다: 윗 간격·구분선을 없앤다. */
+    & > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    & h3 { font-size: var(--rm-size-reading); font-weight: var(--rm-weight-emphasis); margin: 24px 0 8px; }
+    /* 「검토가 고친 곳」에서 소제목으로 옮길 때 판본 줄(sticky)에 가리지 않게 한다. */
+    & h1, & h2, & h3, & h4 { scroll-margin-top: 72px; }
+    & p { margin: 8px 0; }
+    & ul, & ol { margin: 8px 0; padding-left: 20px; }
+    & ul { list-style: disc; }
+    & ol { list-style: decimal; }
+    & li { margin: 4px 0; }
+    & li::marker { color: var(--c-fg-faint); }
+    /* 하위 항목은 상위 항목에 붙여 묶음으로 읽히게 하고, 단계마다 표시를 바꾼다. */
+    & li > ul, & li > ol { margin: 2px 0 6px; }
+    & li li { margin: 2px 0; }
+    & ul ul { list-style: circle; }
+    & ul ul ul { list-style: square; }
+    & strong { font-weight: var(--rm-weight-emphasis); }
+    & a { color: var(--c-brand); text-underline-offset: 3px; }
+    & code { font-family: var(--font-mono); font-size: var(--rm-size-control); background: var(--c-hover); padding: 1px 4px; border-radius: 4px; }
+    & table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: var(--rm-size-body); font-variant-numeric: tabular-nums; }
+    & th, & td { border-bottom: 1px solid var(--c-line); padding: 8px 12px 8px 0; text-align: left; vertical-align: top; }
+    & th { font-weight: var(--rm-weight-emphasis); color: var(--c-fg-muted); font-size: var(--rm-size-label); }
+    & blockquote { margin: 12px 0; padding-left: 12px; border-left: 2px solid var(--c-line-strong); color: var(--c-fg-muted); }
+    & hr { border: 0; border-top: 1px solid var(--c-line); margin: 24px 0; }
+    & mark { background: var(--c-warn-soft); color: inherit; padding: 0 2px; border-radius: 2px; }
+    /* 회의록 속 시각 표시: 누르면 그 시점부터 듣는다. 폰에서도 누르기 쉽게 세로 여백을 둔다. */
+    & .ts-chip {
+      display: inline-flex; align-items: center; min-height: 24px; padding: 0 6px; margin: 0 1px;
+      border-radius: 6px; border: 0; cursor: pointer;
+      background: var(--c-brand-soft); color: var(--c-brand);
+      font-family: var(--font-mono); font-size: var(--rm-size-label); line-height: 1.4; font-variant-numeric: tabular-nums;
+    }
+    & .ts-chip:hover { background: var(--c-hover); }
+    @media (max-width: 639px) { & .ts-chip { min-height: 32px; padding: 0 8px; } }
+  }
+  /* 내보내기 팝오버의 공유 요약 미리보기: 같은 본문 스타일을 좁은 칸에 맞게 줄인다. */
+  .minutes-doc.share-brief {
+    font-size: var(--rm-size-control);
+    line-height: 1.6;
+    & p, & ul { margin: 4px 0; }
+    & li { margin: 2px 0; }
+  }
+  @keyframes copy-flash { from { background-color: var(--c-brand-soft); } }
+  .copy-flash { animation: copy-flash 640ms ease-out; }
+}
+
+button.rm-play-circle.rm-play-circle { --_button-radius: var(--radius-full); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 160ms; }
+
+/* iOS Safari zooms into a focused field under 16px. Unlayered so it wins over the size utilities. */
+@media (pointer: coarse) {
+  :where(input, textarea, select, [contenteditable="true"]):not(.type-title) { font-size: var(--rm-size-section); }
+}
+
+#app:empty:not([data-crashed])::before, .rm-loading {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  --bar: linear-gradient(var(--c-press), var(--c-press)) no-repeat;
+  background:
+    var(--bar) 16px 14px / 140px 20px,
+    var(--bar) 0 48px / 100% 1px,
+    var(--bar) 16px 68px / calc(100% - 32px) 44px,
+    var(--bar) 16px 144px / 60% 14px, var(--bar) 16px 168px / 35% 10px,
+    var(--bar) 16px 208px / 75% 14px, var(--bar) 16px 232px / 35% 10px,
+    var(--bar) 16px 272px / 50% 14px, var(--bar) 16px 296px / 35% 10px,
+    var(--bar) 16px 336px / 68% 14px, var(--bar) 16px 360px / 35% 10px,
+    var(--c-canvas);
+  animation: rm-skeleton 1.2s ease-in-out infinite;
+}
+@keyframes rm-skeleton { 50% { filter: brightness(0.96); } }
+
+#logout-status, #session-end {
+  margin: auto;
+  max-width: calc(100% - 2rem);
+  background: var(--c-canvas);
+  color: var(--c-fg);
+  padding: 1rem;
+  font-size: var(--rm-size-body);
+  overflow-wrap: anywhere;
+}
+#logout-status::backdrop, #session-end::backdrop { background: var(--c-canvas); }
+#logout-status button { margin-top: 1rem; padding: .75rem; color: var(--c-brand); }

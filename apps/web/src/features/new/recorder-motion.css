@@ -1,0 +1,94 @@
+.rm-goo-menu {
+  --goo-fill: var(--c-press);
+  pointer-events: none;
+}
+
+.rm-goo-menu[data-state="closed"] .rm-goo-action {
+  pointer-events: none !important;
+}
+
+.rm-goo-blobs {
+  position: absolute;
+  inset: -163px -160px -28px;
+  pointer-events: none;
+}
+
+.rm-goo-origin,
+.rm-goo-blob,
+.rm-goo-action,
+.rm-goo-open-icon {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.rm-goo-origin,
+.rm-goo-blob {
+  top: 139px;
+  left: 136px;
+  background: var(--goo-fill);
+}
+
+.rm-goo-origin {
+  top: 141px;
+  left: 138px;
+  width: 44px;
+  height: 44px;
+}
+
+.rm-goo-action {
+  inset: -24px auto auto -24px;
+  cursor: pointer;
+  outline: none;
+  text-align: center;
+  touch-action: manipulation;
+}
+
+.rm-goo-action[data-highlighted] {
+  box-shadow: inset 0 0 0 2px var(--c-brand);
+}
+
+.rm-goo-action[data-disabled] {
+  opacity: 0.5 !important;
+  cursor: default;
+}
+
+.rm-goo-action > svg {
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+
+.rm-goo-action > span {
+  position: absolute;
+  top: -19px;
+  left: 50%;
+  color: var(--c-fg);
+  font-size: var(--rm-size-small);
+  font-weight: var(--rm-weight-emphasis);
+  pointer-events: none;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.rm-goo-open-icon {
+  inset: -22px auto auto -22px;
+  width: 44px;
+  height: 44px;
+  pointer-events: none;
+}
+
+.rm-goo-notice {
+  position: absolute;
+  top: -164px;
+  width: 210px;
+  background: var(--c-raised);
+  color: var(--c-fg);
+  font-size: var(--rm-size-small);
+  pointer-events: none;
+  border-radius: 14px;
+  padding: 6px 9px;
+}

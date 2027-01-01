@@ -1,0 +1,175 @@
+{
+  "template_id": "meeting_public_kr_v3",
+  "version": 1,
+  "title_target": {
+    "role": "title_box",
+    "selector": {
+      "container": "table",
+      "min_text_nodes": 2,
+      "exclude_as_body_table": true
+    },
+    "required": true
+  },
+  "prototypes": [
+    {
+      "id": "page_heading",
+      "role": "paragraph",
+      "selector": {
+        "paraPrIDRef": "21",
+        "styleIDRef": "25",
+        "forbid": [
+          "tbl",
+          "fieldBegin",
+          "fieldEnd",
+          "bookmark"
+        ]
+      },
+      "maps_from": [
+        "heading:h1",
+        "heading:attachment",
+        "page_heading"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "body_heading",
+      "role": "paragraph",
+      "selector": {
+        "paraPrIDRef": "22",
+        "styleIDRef": "26",
+        "forbid": [
+          "tbl",
+          "fieldBegin",
+          "fieldEnd",
+          "bookmark"
+        ]
+      },
+      "maps_from": [
+        "heading:h2",
+        "heading:h4",
+        "heading:h5",
+        "heading:h6"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "numbering",
+      "role": "paragraph",
+      "selector": {
+        "paraPrIDRef": "23",
+        "styleIDRef": "27",
+        "forbid": [
+          "tbl",
+          "fieldBegin",
+          "fieldEnd",
+          "bookmark"
+        ]
+      },
+      "maps_from": [
+        "heading:h3"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "paragraph",
+      "role": "paragraph",
+      "selector": {
+        "paraPrIDRef": "24",
+        "styleIDRef": "28",
+        "forbid": [
+          "tbl",
+          "fieldBegin",
+          "fieldEnd",
+          "bookmark"
+        ]
+      },
+      "maps_from": [
+        "paragraph"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "body_item",
+      "role": "paragraph",
+      "selector": {
+        "paraPrIDRef": "25",
+        "styleIDRef": "29",
+        "forbid": [
+          "tbl",
+          "fieldBegin",
+          "fieldEnd",
+          "bookmark"
+        ]
+      },
+      "maps_from": [
+        "list:depth0"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "body_detail",
+      "role": "paragraph",
+      "selector": {
+        "paraPrIDRef": "26",
+        "styleIDRef": "30",
+        "forbid": [
+          "tbl",
+          "fieldBegin",
+          "fieldEnd",
+          "bookmark"
+        ]
+      },
+      "maps_from": [
+        "list:depth1",
+        "list:numbering_body"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "remark",
+      "role": "paragraph",
+      "selector": {
+        "paraPrIDRef": "27",
+        "styleIDRef": "31",
+        "forbid": [
+          "tbl",
+          "fieldBegin",
+          "fieldEnd",
+          "bookmark"
+        ]
+      },
+      "maps_from": [
+        "list:remark"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "data_table_4col",
+      "role": "table",
+      "selector": {
+        "container": "table",
+        "min_rows": 2,
+        "exclude_title_box": true,
+        "header_contains": [
+          "항목",
+          "담당",
+          "기한",
+          "비고"
+        ]
+      },
+      "maps_from": [
+        "table:4col",
+        "table"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

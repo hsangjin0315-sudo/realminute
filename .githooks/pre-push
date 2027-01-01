@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# Scan everything a push would publish: every file touched by the pushed commits
+# (as of the pushed tip) plus every line added anywhere in the pushed range.
+# Commits the remote already has (reachable from any of its remote-tracking refs) were
+# scanned when they were first pushed, so only the new ones are scanned again. Without
+# this, the first push of a new branch rescanned the whole history.
+# Push from outside any agent sandbox so the private denylist is available.
+set -uo pipefail
+remote="${1:-origin}"
+root="$(git rev-parse --show-toplevel)"
+zero=0000000000000000000000000000000000000000
+rc=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [[ "$local_sha" == "$zero" ]] && continue
+  range=("$local_sha" --not)
+  [[ "$remote_sha" != "$zero" ]] && git cat-file -e "$remote_sha^{commit}" 2>/dev/null && range+=("$remote_sha")
+  [[ -n "$(git for-each-ref --count=1 "refs/remotes/$remote/")" ]] && range+=(--remotes="$remote")
+  [[ -z "$(git rev-list -n 1 "${range[@]}")" ]] && continue  # nothing new to publish
+  tmp="$(mktemp -d)"
+  mapfile -d '' files < <(git log --format= --name-only -z --diff-filter=ACMR "${range[@]}" | sort -zu)
+  for f in "${files[@]}"; do
+    [[ -z "$f" ]] && continue
+    git cat-file -e "$local_sha:$f" 2>/dev/null || continue
+    mkdir -p "$tmp/tip/$(dirname "$f")"
+    git show "$local_sha:$f" > "$tmp/tip/$f"
+  done
+  mkdir -p "$tmp/history"
+  # Split so the scanner's 5 MB file limit applies to pushed files, not to this dump.
+  # Python, because BSD split has no -C. NUL bytes are dropped so the scanner reads every chunk as text.
+  if ! git log -p --format= "${range[@]}" -- . | python3 -I -c '
+import sys
+out, size, count = None, 0, 0
+for line in sys.stdin.buffer:
+    if not line.startswith(b"+") or line.startswith(b"+++ "):
+        continue
+    line = line.replace(b"\0", b"")
+    if out is None or size + len(line) > 4 << 20:
+        if out:
+            out.close()
+        out, size, count = open(f"{sys.argv[1]}{count:04d}", "wb"), 0, count + 1
+    out.write(line)
+    size += len(line)
+if out:
+    out.close()
+' "$tmp/history/added-lines."; then
+    echo "[leak-guard] BLOCK could not collect added lines from the pushed history" >&2
+    rc=1
+  fi
+  git log --format=%B "${range[@]}" > "$tmp/history/commit-messages.txt"
+  manifest="$(mktemp)"
+  git show "$local_sha:data-manifest.txt" > "$manifest" 2>/dev/null || : > "$manifest"
+  mkdir -p "$tmp/tip"
+  LEAK_GUARD_TREE="$tmp/tip" LEAK_GUARD_MANIFEST="$manifest" "$root/scripts/leak-guard.sh" "$tmp" || rc=1
+  rm -rf "$tmp" "$manifest"
+done
+(( rc )) && echo "Push blocked by leak-guard. Rewrite the offending commits before pushing." >&2
+exit $rc

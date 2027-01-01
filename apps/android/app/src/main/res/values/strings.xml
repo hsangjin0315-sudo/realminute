@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RealMinute</string>
+    <string name="server_setup_title">서버 연결</string>
+    <string name="server_setup_hint">https://realminute.example</string>
+    <string name="server_connect">연결</string>
+    <string name="webview_update">Android 시스템 WebView를 업데이트한 뒤 앱을 다시 여세요.</string>
+    <string name="server_invalid">HTTPS 서버 주소를 확인하세요.</string>
+    <string name="recording_channel">녹음 알림</string>
+    <string name="notification_channel">알림</string>
+    <string name="recording_active">회의를 녹음하고 있습니다.</string>
+    <string name="microphone_denied">마이크 권한이 없어 녹음을 시작하지 않았습니다. 설정에서 권한을 허용한 뒤 다시 시도하세요.</string>
+    <string name="notification_denied">알림 권한이 없어 알림을 보내지 않았습니다.</string>
+    <string name="login_expired_notice">로그인이 만료됐습니다. 이 기기에 저장한 녹음은 남아 있습니다. 다시 로그인하세요.</string>
+    <string name="server_change_message">진행 중인 녹음을 멈추고 서버 주소 설정 화면으로 이동합니다.</string>
+</resources>

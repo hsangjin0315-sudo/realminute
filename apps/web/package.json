@@ -1,0 +1,46 @@
+{
+  "name": "realminute-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run lint:typography && tsc --noEmit && vite build",
+    "lint:typography": "node scripts/check-typography.mjs",
+    "watch": "vite build --watch",
+    "test": "node --test --experimental-strip-types --no-warnings $(find src -name '*.test.ts' ! -path 'src/features/past/note-incarnation.test.ts' | sort)",
+    "test:integration": "node --test --experimental-strip-types --no-warnings 'src/features/past/note-incarnation.test.ts'",
+    "test:full": "node --test --experimental-strip-types --no-warnings 'src/**/*.test.ts'",
+    "test:browser": "npm run build && npm run test:browser:built",
+    "test:typography": "node tests/typography.browser.cjs",
+    "test:browser:built": "node tests/run-browser.cjs"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.17",
+    "@astryxdesign/theme-neutral": "0.7.17",
+    "@rhwp/core": "0.9.3",
+    "@stylexjs/stylex": "0.19.2",
+    "@xmldom/xmldom": "0.9.12",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "fflate": "0.8.4",
+    "lucide-react": "1.49.0",
+    "motion": "12.23.25",
+    "pretendard": "1.3.9",
+    "qrcode-generator": "2.0.4",
+    "radix-ui": "1.6.7",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwind-merge": "3.7.0",
+    "yjs": "13.6.32"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "22.20.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "playwright": "1.60.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.3.7"
+  }
+}

@@ -1,0 +1,31 @@
+name: 기능 제안
+description: 새 기능은 구현하기 전에 여기에서 목적과 범위를 합의합니다.
+title: "[제안] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 어떤 일이 불편한가요?
+      description: 실제 회의 내용과 회사·사람 이름은 빼고 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 원하는 동작
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 범위와 제외할 것
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 지금 쓰는 방법이나 다른 대안
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: 참여
+      options:
+        - label: 합의 후 직접 구현할 수 있습니다.

@@ -1,0 +1,71 @@
+name: windows installer
+
+on:
+  workflow_dispatch:
+    inputs:
+      inputs_release:
+        description: Release tag in this repository that holds the four prebuilt inputs
+        required: true
+        default: build-inputs
+
+permissions:
+  contents: read
+
+jobs:
+  installer:
+    name: unsigned installer
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - name: Setup Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.10.0"
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13.17"
+      - name: Install NSIS
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends nsis
+      - name: Download prebuilt inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.inputs_release }}
+        run: |
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/inputs" \
+            --pattern realminute-rhwp-core-0.9.3-no-nimbus.zip \
+            --pattern realminute-whisper-1.9.6-win64.zip \
+            --pattern realminute-ffmpeg-9.1-lgpl-win64-shared.zip \
+            --pattern realminute-ffmpeg-9.1-lgpl-corresponding-source.tar.gz
+      - name: Build the web app and the server bundle
+        run: |
+          (cd apps/web && npm ci --no-audit --no-fund --loglevel=error)
+          python3 scripts/install_rhwp.py "$RUNNER_TEMP/inputs/realminute-rhwp-core-0.9.3-no-nimbus.zip"
+          (cd apps/web && npm run build)
+          mkdir -p "$RUNNER_TEMP/out"
+          python3 scripts/package_local_server.py --dist apps/web/dist --out "$RUNNER_TEMP/out"
+      - name: Build the installer
+        run: |
+          python3 -I scripts/electron_ffmpeg_source.py --out "$RUNNER_TEMP/out"
+          python3 -I scripts/kordoc/build-bundle.py "$RUNNER_TEMP/out"
+          python3 -I scripts/build_desktop.py --source "$RUNNER_TEMP"/out/realminute-local-*.tar.gz --out "$RUNNER_TEMP/out" \
+            --whisper "$RUNNER_TEMP/inputs/realminute-whisper-1.9.6-win64.zip" \
+            --ffmpeg "$RUNNER_TEMP/inputs/realminute-ffmpeg-9.1-lgpl-win64-shared.zip" \
+            --ffmpeg-source "$RUNNER_TEMP/inputs/realminute-ffmpeg-9.1-lgpl-corresponding-source.tar.gz" \
+            --electron-ffmpeg-source "$RUNNER_TEMP"/out/realminute-electron-*-ffmpeg-source.tar.gz \
+            --kordoc "$RUNNER_TEMP/out/realminute-kordoc-4.26.26-win64.zip"
+          (cd "$RUNNER_TEMP/out" && sha256sum RealMinute-Setup-x64-*.exe > SHA256SUMS)
+      - name: Keep the installer
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: RealMinute-Setup-x64-unsigned
+          path: |
+            ${{ runner.temp }}/out/RealMinute-Setup-x64-*.exe
+            ${{ runner.temp }}/out/SHA256SUMS
+          if-no-files-found: error

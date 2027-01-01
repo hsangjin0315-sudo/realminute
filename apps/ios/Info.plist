@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>ko</string>
+    <key>CFBundleDisplayName</key><string>RealMinute</string>
+    <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.2</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSRequiresIPhoneOS</key><true/>
+    <key>NSBonjourServices</key>
+    <array><string>_realminute._tcp</string></array>
+    <key>NSCameraUsageDescription</key><string>PC에 표시된 연결 QR 코드를 읽을 때 카메라를 사용합니다.</string>
+    <key>NSLocalNetworkUsageDescription</key><string>같은 네트워크의 개인 PC에 연결해 녹음을 실시간으로 보내거나 보관된 녹음을 보냅니다.</string>
+    <key>NSMicrophoneUsageDescription</key><string>직접 시작한 회의를 녹음해 이 iPhone에 보관합니다. 다른 앱으로 전환하거나 화면이 잠겨도 녹음이 계속됩니다.</string>
+    <key>NSSupportsLiveActivities</key><true/>
+    <key>NSScreenCaptureUsageDescription</key><string>직접 시작한 회의에서 다른 앱 소리를 마이크와 함께 녹음합니다. 화면 영상은 저장하지 않습니다.</string>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>audio</string>
+        <string>screen-capture</string>
+    </array>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key><false/>
+        <key>UISceneConfigurations</key>
+        <dict>
+            <key>UIWindowSceneSessionRoleApplication</key>
+            <array>
+                <dict>
+                    <key>UISceneConfigurationName</key><string>Default</string>
+                    <key>UISceneDelegateClassName</key><string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+                </dict>
+            </array>
+        </dict>
+    </dict>
+    <key>UILaunchScreen</key><dict/>
+    <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+</dict>
+</plist>

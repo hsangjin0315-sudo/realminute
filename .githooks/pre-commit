@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Scan the staged content (not the working tree) with scripts/leak-guard.sh.
+# Enable once per clone:  git config core.hooksPath .githooks
+set -uo pipefail
+root="$(git rev-parse --show-toplevel)"
+mapfile -d '' files < <(git diff --cached --name-only -z --diff-filter=ACMR)
+(( ${#files[@]} == 0 )) && exit 0
+tmp="$(mktemp -d)"; manifest="$(mktemp)"; trap 'rm -rf "$tmp" "$manifest"' EXIT
+for f in "${files[@]}"; do
+  mkdir -p "$tmp/$(dirname "$f")"
+  git show ":$f" > "$tmp/$f"
+done
+git show ":data-manifest.txt" > "$manifest" 2>/dev/null || : > "$manifest"
+if ! LEAK_GUARD_TREE="$tmp" LEAK_GUARD_MANIFEST="$manifest" "$root/scripts/leak-guard.sh" "$tmp"; then
+  echo "Commit blocked by leak-guard. Remove the reported content and commit again." >&2
+  exit 1
+fi

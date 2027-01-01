@@ -1,0 +1,263 @@
+# RealMinute data manifest: the only data files this repository may contain.
+# Data = everything under demo/, eval/, templates/ and fixtures/ folders, plus data-shaped files
+# (JSON, CSV, subtitles, text, media, office documents) anywhere else. All of it is invented dummy
+# data. Commits that add or change a data file not listed here with the same SHA-256 are blocked.
+# Regenerate with `python3 scripts/leak_check.py manifest-update` only after a maintainer has
+# reviewed the new data.
+325cec4c431489fffff744b37d0ce9ef48c826b712581ac801a1ed2b6f4c8347  apps/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
+3c6addf3f20972a12a0c33e6f6fe9e0857a0bdb512dce5d59f4bd007b236c157  apps/ios/Assets.xcassets/AppIcon.appiconset/Contents.json
+f5fb0e1f3a8142892ed092efb5955c1c2cc537003a89ad7bbdb9dade7fe8985f  apps/ios/Assets.xcassets/Contents.json
+2df5d09837cd96f16e50c92406136245f86c40323c8b0a7b3ad43cd3017e7a70  demo/README.md
+9067213cb94e677772018c5815c1c65b0e8fdddf53f1a20593b796e603a6a55a  demo/brain/entities/bep.md
+6117129efc1c482a108937c8585f59da6f02fe6e2d85a62678e21421fc271659  demo/brain/entities/cwip.md
+708f1b5b4aa360d772de23fed558772266aa1953f8448fff57876a03c47012d7  demo/brain/entities/dsw.md
+6d3f7cbc3834854dd89a63795a8d4f69b7ab15e9fde635fd528f5a55043e3534  demo/brain/entities/greencity.md
+d3c9137e95a085f1e420da1bb2e19a61ecbee449b6789914bfc0ec95a3756167  demo/brain/entities/hanbitlab.md
+3924e7ca4fbe9a5efde3bcd5ee955c6dc8faacb8dcd0283275fe804a4a6b434c  demo/brain/entities/hanmaru.md
+c9ac209384887fe682d34364b8ea86e88a93da4ca22deb5033a3f99667066339  demo/brain/entities/ikca.md
+7a9e4e4edacfc5726ffce2e93c175bf949658119f9615e2525282bd42147fd4a  demo/brain/entities/mbwi.md
+a4a98e5db606093edd2542b99cc21d3e506eb01c400390f71536cd14412ae516  demo/brain/entities/mulgyeol.md
+cf2086b02207bf92b6d3f18a7e5f90c73c2bd46ae1351f06199966ad57f03d5b  demo/brain/entities/nidf.md
+32f9f4d0e5ddddf0bf2abbb16670cf1a0732e9192e26d6427cca8cd931eada66  demo/brain/entities/saebyeori.md
+e69aa202bd5886520dcaf302c1e9bdcee0e35370d9d67b5043c94c889bc14f49  demo/brain/entities/vfs.md
+c66e381e51bb1558ff599d8ced44bd46bc6fd816f63f21b97709d52be64cf84a  demo/brain/knowledge/감축 잠재량.md
+9996a24c0925f383938c583149130e694ac576687f82a45a3f0a765e1c2f8257  demo/brain/knowledge/공공건물 에너지 진단.md
+d458f9dc9efd830a348e6eb0b366006a8e0755db43c3d11ceb63ba57acbc5788  demo/brain/knowledge/공급망 배출(Scope 3).md
+3abcff789bac5025be9d9647f507ec7b0c39a2000b7c330337d58b7fb0e76aee  demo/brain/knowledge/기준 배출량.md
+504cc69cbcfe74e30590274a78359899b14e710300936da2ce8614ce0e216c53  demo/brain/knowledge/누수 감지 센서.md
+933acb3fb7aa21e410cedac3935238ea3d78e7bd67a5795e64f81b741d3b03d4  demo/brain/knowledge/무수수량(NRW).md
+fd089ef6f6086ea531e85adb9eec991b3d863887d993dd427eb2efd7bb6e3381  demo/brain/knowledge/배출계수.md
+71d4295eba4d281bb031eb3e0aacdfe9ec5013198295c6825df4adc7e81552a1  demo/brain/knowledge/생활폐기물 성상조사.md
+2905bcd703e2e4b544f99defc66f37195bb1809d43de7693a2eddad0b83a55b5  demo/brain/knowledge/수거·선별 체계.md
+bf23cc6f885584d8240053909821674cb13744aa161919bf7e74f76131e4530e  demo/brain/knowledge/수위관측소.md
+2678ae96cc1b03b96794bae9af67bfc93c3f67efa24a784458ebd2ecc0f6d20b  demo/brain/knowledge/실증 사업.md
+1ec2d40a651b51291c19439a8f68aa18ce8b3bdeb879aa61f14e6595153417ac  demo/brain/knowledge/역량강화 교육 수요조사.md
+3b7ab1749605f505f80439555db162c2f14df896ebf6ff67d0eb2eca0a7be2a7  demo/brain/knowledge/유역 물수지.md
+d342ca4e051e5cde286039d34c71607a86931b4758474475e51a89eeca82c0cb  demo/brain/knowledge/이해관계자 워크숍.md
+cdd43b9d55012a57313c804c07914ce003002c998c179a9f20d71de384084946  demo/brain/knowledge/재위탁.md
+2a05b966d928ec0083e1d1601e5ab510bb6761a199f30f9d3f7571938dc3c076  demo/brain/knowledge/제품 탄소발자국(PCF).md
+1cbfde03cde97ee6417c692743de22c79ed54584771f7725b2400c3fe70e0207  demo/brain/knowledge/중간 점검.md
+7b678fe46bebf03dd1eb827da49463e16a4d03be102602a19eb12f6d74669c94  demo/brain/knowledge/타당성조사.md
+f6968abe8ef0dcd730656a74a93b0f02718bc7b3f105137b878f0d5f8c0df2a0  demo/brain/knowledge/현장 실습.md
+eaeb41a51bf7b34be4cb00e00ef10cc95dc45a16e28913fcc63d7beb1fb593dd  demo/brain/knowledge/홍수·가뭄 조기경보.md
+4b8242b60b4154775db8cecf5ecac6d1166ce0d1f8bebaccc6df551f3f928fc8  demo/brain/meetings/260706_글로벌사업팀_7월2주_주간계획.md
+745a5735044f25a4c0d421ec50bc01db33c1f1cee5d419e46182d0828cec37ce  demo/brain/meetings/260706_회의록_새벼리_글로벌사업팀_주간업무공유.md
+3e880724e0f627d1a5e43fc89068af9ad34594e0966e3a393e553aa9490cba87  demo/brain/meetings/260713_글로벌사업팀_7월3주_주간계획.md
+6986caee87573dfc124df2e92e41daf49ca7f3ebda96dfb07aebb92d7fa69c00  demo/brain/meetings/260713_회의록_새벼리_글로벌사업팀_주간업무공유.md
+4750a9c7bc4e30ec04d9660bca4e8fc4529daa0ca882649cf700a53fd1fd5fbb  demo/brain/meetings/260720_글로벌사업팀_7월4주_주간계획.md
+cd56c0defd273b058d2ab0b7d790c0a6c05538f924fc557fb61d566474579d28  demo/brain/meetings/260720_회의록_새벼리_글로벌사업팀_주간업무공유.md
+bce25111ed15ee252e70859c4ff9698e9a352cfd0025a3332420ebe92da71cd9  demo/brain/meetings/260727_글로벌사업팀_7월5주_주간계획.md
+fcc96cc7cd292eca714a6072b45559a3cf1d6508c27ed9eb4bc6a16581cbe3a8  demo/brain/meetings/260727_회의록_새벼리_글로벌사업팀_주간업무공유.md
+8949747dfbbb63f546f66dfb8dcec3a306ca1b31ab02d32ad7bd5a7db476575c  demo/brain/meetings/260803_글로벌사업팀_8월2주_주간계획.md
+f08e789fb3d78ef8130647d9329efe3881dc602a1c3a7f4932f4b6c5d330e0a9  demo/brain/meetings/260803_회의록_새벼리_글로벌사업팀_주간업무공유.md
+e179381b05a762cbf63fcb4c92363d891c01b4494b87fe42e6bb5900ebdcd63c  demo/brain/meetings/260810_글로벌사업팀_8월3주_주간계획.md
+35701e4731f7369000d64804a6b36d29b032e07d2948a462a0aa1505a0485e5a  demo/brain/meetings/260810_회의록_새벼리_글로벌사업팀_주간업무공유.md
+02079b246d979af62a7a2f8d1cf31d999be8e6529365c1bf67dd8e8d7ff6268a  demo/brain/meetings/260817_글로벌사업팀_8월4주_주간계획.md
+6285d879e900fc599f5e0beaa0aac7b52484cb309b2b5d6d9f14bf538ddf7c8d  demo/brain/meetings/260817_회의록_새벼리_글로벌사업팀_주간업무공유.md
+a74c15b18db1fb6057833a9f72fbd6e7fe1d6e48fb30aa93c873789414dc9df5  demo/brain/meetings/260824_글로벌사업팀_8월5주_주간계획.md
+d1fbbf16a22100afb1dafcede07523ee354bc7e7fa7a8e4cf238b22f4b6e4406  demo/brain/meetings/260824_회의록_새벼리_글로벌사업팀_주간업무공유.md
+a3e0accd944d297378ad9a2c497b7fcd19a0899f92e1452297fe4143de49661e  demo/brain/meetings/260831_글로벌사업팀_8월6주_주간계획.md
+f89b1e3fff6f7b9126b9b79eb72fdd9d1e5e72062d0b707b6c55709cd7630f25  demo/brain/meetings/260831_회의록_새벼리_글로벌사업팀_주간업무공유.md
+6d906a6c3984833e4a363851a532714010f895887b6a4502ad6ef85354bd4e7a  demo/brain/meetings/260907_글로벌사업팀_9월2주_주간계획.md
+bd4d4d0bd30dce67cd6f9a936399865753e84f5cc2c46a531b6f3d6997b491f7  demo/brain/meetings/260907_회의록_새벼리_글로벌사업팀_주간업무공유.md
+5c51d796d0a87e989ca3f48708f89929a75f262a26054137447913dc76186c6e  demo/brain/meetings/260914_글로벌사업팀_9월3주_주간계획.md
+636c2b07053e4590a6365820be56eddffed7bb96ff06f9a6361ba94cc88a762a  demo/brain/meetings/260914_회의록_새벼리_글로벌사업팀_주간업무공유.md
+cdd474442f8384016e90cd0c13f9c1d178c6b365fe335ca8f6c4f09fd53cdbf7  demo/brain/meetings/260921_글로벌사업팀_9월4주_주간계획.md
+3f15f61e62e9d3d9b9806cacc1d80fc5f4e634c9ef43e735c9af2440b9e516e4  demo/brain/meetings/260921_회의록_새벼리_글로벌사업팀_주간업무공유.md
+43c1fccb71001d0b8f3c54ca15a5d5e4a88748a3eb6973e2932014b1c6affa48  demo/brain/meetings/260928_글로벌사업팀_9월5주_주간계획.md
+6e52b39d2bf833dd0905f92cdf025a1dee1a55b69cfc7d0d9dd79750da0357d2  demo/brain/meetings/260928_회의록_새벼리_글로벌사업팀_주간업무공유.md
+862f00eedf955cfe95e732467ed6f8427e9dabb0326d40fa4883015d62195f76  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-06-12_착수_회의록.md
+32c791474616ab9dc0dc6532819db96331f44388a9194dbc975c746bbce5dcbf  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-07-02_설문설계.md
+45c1b219cf03337a9fd96a32d11f964b827008468a267aa85498b06c43ace6b0  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-08-20_중간점검_회의록.md
+69c2b5d7ae06cf0ec9f3fcfe2caf9154cc2e7e5a8f6279491821776d88863820  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-10-02_설문결과_120곳.md
+f103bef66fdc95c3b569c28ae1343f422fc1f86698825c08716a2624aeef584d  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-11-08_심층면담요약.md
+7d718a3e666236fcfef9762b80d0977823f08b60d3528a3d949b620e8d0eb0b9  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-11-14_해외진출애로유형.md
+69e63248a1284091c65a0e94774a30452345fdb60d04fa86b99ffbc39aa2df1f  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-12-05_CWIP지원프로그램개선안.md
+04b5284b1fefe975ab9a8bf0a5230487b6d1557c6d4f68b451c9e673beca349d  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/2025-12-12_최종보고_회의록.md
+8734c1de50cd222c882e259b597ad28932ac7392f4dd0e92fae65d80cfd1bccc  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/Home.md
+fffd535fffc795c600aab2513c35e3bc882c9428bf2973cddf101c32cd24337f  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-06-16_설문문항_1차안공유.md
+225292e93ed161d387e80b8cdd4090f8ea5578c04732e39b6c704892326ec7bb  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-06-24_설문문항_확정안회신.md
+b1789cd049309eafe3c0a073d55b5a5dac467540c60fdaee3ff218b3b754eaa7  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-07-07_설문배포대상_120곳명단_1차검토.md
+d87d8cce62bf3ce81a936bc7ce809aa0d3d7c279ce1d2c4a0cc8a9f5d0cc419b  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-07-15_설문배포대상_120곳명단_확정.md
+a1eb489252d5135a64e0b06e5abbfd200651e510742f8aa93b9f6bce9a9f64c7  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-08-22_회수율중간보고.md
+6a232fe545e7ebae67e2ca00ed24ef64be9bf565ea7495288f8996f6f39070aa  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-09-10_회수율중간보고_추가독려.md
+3d8a1986c1450a40ba13c55ff552239f9f1418a567de74b544b80541409e1e67  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-10-08_심층면담기업_선정협의.md
+a6408def719471ea1c04b85180a8c79cab8fc9625db480978571c8f066ca5f49  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-10-20_심층면담기업_확정및일정.md
+44d7a380e0151e56fe66fa3cfe097f24253a76eb02d00699c0649ccf55237ff7  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-12-02_최종보고_의견조회.md
+5950a8e288e0b030a3e93d128fa5a06269b6d2a856bd03265bfb10bd687ec3bc  demo/brain/projects/2025년_CWIP_물산업 해외진출 수요조사/mail/2025-12-08_최종보고_의견반영회신.md
+2763b2373da98cabed240b6dfc84e18237b0286b4f2c6c55f73fec60986e7eaf  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-08-13_내부 착수 준비회의_회의록.md
+761d9fd11c9ad1c61238c864eb910a2fa8fa6146107be17b5770ffe3f8add686  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-08-14_NIDF 과업지시서 요약.md
+f3ac746762b291650540810653bfb6ff346e1a2786ee52796099c944cf110339  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-08-27_MBWI 사전협의_회의록.md
+139acbef9312a93b3464bfaaafaafad57f1fe0a5019ba4ffca01d2272b895123  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-08-28_남능 유역 시범 모니터링 개념 메모.md
+8b1c6880ee4daff2a5c7e796d532ff81f52a974b381375e9ceaff34ca1a49330  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-09-02_라오스 유역 물관리 제도 개요.md
+3a1627b5c0602c25def51b90a7b66ad4d808875a99c59cc75fae2d448773e704  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-09-08_교육 커리큘럼 초안(3개 분야).md
+1e4f0d2bdef2679e6e80e826b475137c2cc291b83a3e475cbd2bbf974364cfaa  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-09-10_VFS 재위탁 협의_회의록.md
+5e88027987d924d839ddbb0d5793346c8f228d1d20f7a80df01936e9dc4440f0  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-09-17_교육 커리큘럼 내부 검토_회의록.md
+43e57bd50976dcf7b2d0c564b182b5148b63cf26654f48c261d1ba2190609425  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-09-22_1회차 교육장 운영계획.md
+ef4b85ba1f4a595da98195da67987ac41396beb67cd1a51f5199d82eda6f245b  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-09-29_메콩 수자원 역량강화 사업 착수 화상회의_회의록.md
+4ec91fc8ac845da3724776302f7465847f978d6fb36073d9efee9ed58dc0d292  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/2026-09-30_교육 수요조사 설문 초안 요약(24문항).md
+eeed58773a3507b6301f9d085b8cd1550677cd42b612ae4dcc023b5fb641785b  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/Home.md
+285565bbeafa14c4ba10d4b735c758fb8d5d9107c4a47bb1405c37e8c9a99b6c  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-08-12_[NIDF] 메콩 수자원 역량강화 사업 계약 체결 안내.md
+f6669e66ce6093e0d5e80681c70923aed7cf15404b2a81b87bd1bfbe08f53d86  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-08-14_[NIDF] 과업지시서 접수 및 확인.md
+16d7ed0d7facdd653554fe178550227a10d93c15bb68a37b44a10be51a223505  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-08-19_MBWI 사전협의 일정 조율.md
+4cdeef12ad804a14f5caa8705884190ee1f5f0b09dd4ec5b4cfb10e823aecdf2  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-08-22_교육 주제 3개 분야 사전 확인.md
+a6ac45a1ead0e730ec45965f357d3e2d0d868c40d776c77dc78ffa2748179e38  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-08-26_VFS 재위탁 견적 요청.md
+d6f48d97d3d8a1776552ad187d6ced2068c584cb0e2ec8e8f2b931bfc7df7475  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-02_RE_ VFS 재위탁 견적 회신.md
+5b5b9d10c6f04fb9a83122c1bff49160890da1a75e1fcd94853f828bc4667c4a  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-04_Proposal for training venue options in Vientiane.md
+807b30d740a9c14fdd89ab35a2b3f234cbb21b07d4d408122d2b246b996ca7f8  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-05_RE_ Training venue options in Vientiane.md
+c06b14f8c3362890e58a88e889d4ecae27bd96f599c1c1acd8cc0bd579a56ecf  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-08_Trainee selection criteria - consultation with MBWI.md
+2dcbf9132e03f2246776f2d94e0b164c9045816e244115e81e5be891371d902b  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-11_Request for Nam Ngum monitoring data - Dr. Lan.md
+4a484caa30110464b5a618e9be4e943de82184f046de7a7175c5b67ac305d9fb  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-12_RE_ Nam Ngum monitoring data - reply from Dr. Lan.md
+d06e6a424afbfc746fd5f82962b14b1a7ad75398c3cebc14b1c9fdc84f9a8f48  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-15_Field visit options - Xaythany district.md
+986f3bf119361cbe12243ad5bb7bce39a2eb0ca36ba0f7379cfe715df71cba65  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-16_Invitation letters and travel administration - MBWI.md
+66db6ef6bbc9c9621435de34883d854afff14fccd8f3e99fda6dbffdff5c0367  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-18_교육 커리큘럼 초안 의견 요청.md
+d34f9aa4e1a345ee2f63c8ba05c394313a391a7ec5925cc58046ae088f157e15  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-19_RE_ Curriculum draft - comments from MBWI.md
+1e316fa0f52e7bc99b3614be488c6418e8ef16e1a5359a0deae458a341eb9206  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-20_Lao translation schedule - consultation with VFS.md
+c2b19605f16d81e9d5189a8921f457503c46240c0fd07b2755edfbdd2d66a793  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-21_RE_ Lao translation schedule - confirmed.md
+80e82f5777c971139265fea2c8200cbda9cb76363219005fee1d656dcbc5e352  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-24_[NIDF] 메콩 수자원 역량강화 사업 중간 점검 일정 안내.md
+f6d854aa623043460e46060fce9186b58ad83714b4dddb302f38687aee60614d  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-25_착수 화상회의 안건 및 자료 공유.md
+1c8e92ca28dec3154e0781f946fc415ad3c4e0c829867f1dcbe6839bc87dbf04  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-27_[NIDF] 착수회의 참관 감사 및 후속 일정 안내.md
+1bf3597b3d2dec2987ac6f288fde32b8ffa48959e726552ed80704f72e002b2c  demo/brain/projects/2026년_NIDF_메콩 수자원 역량강화 사업/mail/2026-09-30_RE_ Draft needs assessment survey - comments from MBWI.md
+99fea280fb9d42003cbab2c7b7b353d7b25e992fc50593909cb280f7ccd83252  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-03-10_착수보고_회의록.md
+c96ca0412cd8619982d2aec52cc963b2650f8e6df7635cb3a76e774730c33ae8  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-03-10_착수보고서 요약.md
+c0b8e986980ad898b03c0fd14ed20033bd9f472d49a04c15b69d33138439253d  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-04-14_IKCA 화상 협의_회의록.md
+f84b86fc93ac0ee0d7f4e770572864948bb2b094230e4f33ffcb9f2ec30d5b08  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-05-22_1차 현지조사 디브리핑_회의록.md
+a31c612810de935264ad6fc259150d1e3a8791fa6c65fbe50784c5a573f37909  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-05-23_현지조사 방문지 면담 목록.md
+8ba87bb08355259019fd6ef5c6ac7e90998e0128e7db044ffc37d952389b6eef  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-07-15_생활폐기물 성상조사 결과.md
+596b758ee09011b9c1ee77115ba5db5268be72062deb51573f7cbbe02c4b6586  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-07-15_성상조사 결과 검토_회의록.md
+dfe1721611fd5914a4065b6d46ab97b0bef11544d750a915873ef58e8f71dfb4  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-08-05_관광 성수기 비수기 발생량 비교.md
+bea280cac19ab80d3d92c407a3f59e814d285f0c8e68fdc43e75277beff47f5b  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-08-12_수거 선별 체계 대안 3안.md
+755c0baa4329f371421331ce2f66fe7ffa1556175a2bb76287769e1fde7a68b9  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-08-20_대안별 비용 추정.md
+2b1b62c315e6d5ed432b5e8c47a06040b65d8a27676e884dcbe98531d880abee  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-08-24_중간보고_회의록.md
+63727dcbd60b8e905e6ffd977b0df9d241137da3f788887c49769fb261211b75  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-08-24_중간보고서 요약.md
+ad202c7ad3633292e1b47338e76cc48f857ddf9cced7669284e1cd68c9783772  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-09-22_현지 이해관계자 워크숍_회의록.md
+34847eda0f1b8ed1ac38d378f3b1a21e4df2649a1b5853b0e4b2f33727fe1c6c  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/2026-09-25_워크숍 의견 정리.md
+b096d6e59ebd3f88fffb82d06d386a8cf183c1c4c7ceb6506f1de2e45a5abffa  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/Home.md
+998adab575c92501431e3aa084e8cede525a3f30f46c23c6f32e2a7cf52e1817  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-03-03_착수보고 일정 조율.md
+0ea99e5e649169012d02c3f128691a2750a4ef26347d74f9c4f4d069b6f45f0c  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-03-06_착수보고 자료 요청.md
+79a0923c2f4a952803e2abb8f5a04fb81a7a5cd45fa8d535f7e549173f3e206b  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-03-13_IKCA 현지 협력 범위 협의.md
+72aa5bf446815267c065090c5bfaf4fe2b935f30fbae544e32e6b59a6698a83e  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-03-19_IKCA 협력 범위 확정.md
+0fc175f2da6b8d9f3835f0b404ef6e822be0341ab051b834e8d308bf9a4b8134  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-04-02_IKCA 면담 주선 추가협의.md
+5336068975defa5fdabf23c60742eb573ec0b8481b1ae0c3dabc494bb6521401  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-04-21_1차 현지조사 일정 협의.md
+3d31e058c113383d249745dce81a73a0d9372d94530665b334c21148c94ac2d4  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-04-28_1차 현지조사 통역 확정.md
+9faafa6badc93ffe793a35484da28f35818664998a62908cec0dd1a5376af78f  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-05-08_1차 현지조사 준비 점검.md
+46cbf4f31d8942e759187d515504c7143db67185fb693d7dc5f4957d64c32db1  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-05-26_비슈케크 에코플랜 재위탁 견적 요청.md
+d0239fb98ccf2179ddbed1a803ded6e1a20e4b919f5cf14dec7a518d7e0d7633  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-06-02_비슈케크 에코플랜 재위탁 계약.md
+fbdad7bb554cb0616308d45798bb4a33eb43bcd0460e0116b58cd4077379be08  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-06-12_성상조사 방법 협의.md
+a9067bd6f495f1d745722d345a52658d8875e6c2cd81eb9c56893b4a1a1b98ca  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-06-20_성상조사 방법 확정.md
+0d7585851aa3c2fc30b34bcec8cbacb70e024c3d8abeee27e608d82f7133ffc0  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-06-30_성상조사 현장 일정 조율.md
+8cea9a284f9cb58ca435334f23caed1c3198f47025d8a35666a5534e5bcf8ac4  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-07-10_성상조사 결과 송부.md
+c3baad4d2909b5b3562f57fb9d0a9cd5ce79c1d5018a20627552a0ca7c496256  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-07-18_성상조사 추가 분석 요청.md
+e025b6f7707100513b89fda29a48452eeb4fe8267850c3a0e4d4e739ac776978  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-07-25_관광 성수기 수거량 자료 요청.md
+5a45a6777fa669efe0e2e215bb4432bec7fb5624b3ff2654adf87eca261ef4eb  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-08-01_관광 성수기 수거량 자료 수령.md
+426b2f0474fbe73a8fe7ea37124b95b37a97a40d5febac91464fb3d89bb20d22  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-08-14_중간보고 초안 송부.md
+fbf705efea5501f8f957f72a7b1e4214063518bff758eb34cba3bcda14d70884  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-08-19_중간보고 의견 회신.md
+03c4c6c8412648ecc955b302748bd76986c61ff81107d442bfcf693b573a2e01  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-08-21_중간보고 수정본 확정.md
+b1725503c4bd85fcd16ea70ac533ed4fd8d261d3d1fbb4656593b612bac44526  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-09-02_이해관계자 워크숍 초청.md
+02cc4d10071ea8c70e23a38e38a73040d3070cd37506e955d9c57af49624d86a  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-09-10_워크숍 발표자료 공유.md
+b32fd025286a001e37421fc66fb5640e2988df8b3bb24364732f03addb7e2c87  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-09-24_워크숍 결과 공유.md
+51849681eb56b7855c6cb1c583fb3e4c71da9862b5c77f4e7dd422976dba93be  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-09-26_워크숍 후속 조치 협의.md
+2cdd9eb158a2e0d947686e1127e937a4e4cab52689d7f0c51da1a991b86456bf  demo/brain/projects/2026년_NIDF_이식쿨 폐기물관리 타당성조사/mail/2026-09-28_최종보고 목차 협의.md
+a8305e83458afb3645b677de6b8123460596ece4c3d10ce490b2cc5658ce0b3e  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-04-08_착수보고회_회의록.md
+5885ba3327d47dcc1dfd6e1254d406228fcb7e562b98f8408fafe51321c89bf5  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-04-15_착수보고서 요약.md
+88e72273fd9c19d20490749a23881cbaa257d1250730a701059594c4c15222dd  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-05-02_공공건물 12개소 현황표.md
+2d5d6a91c53dbc0a987cc0e67903b589fbaa29d26e149a0a68e0a08c4ae9f162  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-05-13_1차 실무회의_회의록.md
+72d683e0220487dccb9561d398cc9494e1f33b1735e7d6c559e3f32d77b38e38  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-06-17_1차 현장실사 디브리핑_회의록.md
+76c04115244cf0348c7d402b8b2037fa4daad8e2cf7703649501932863b2665d  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-06-25_1차 현장실사 결과.md
+8c626fbc3f6099db4ca08b2a3b2cc230043daad3729220324f3f90f52d06a32a  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-07-22_2차 실무회의_회의록.md
+011fb4b9c9611bdc3d532b19ceaa98fc6a214d1e6247efd4969d8e5783498b20  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-07-30_기준 배출량 산정 방법 메모.md
+f2ec5791147317053335904fd13a6b1d368d570aaf7271d6257d7b568d82fed3  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-08-19_감축 잠재량 1차 분석.md
+6999461b26205cc2bb4c18073b28b0d180850ea01bef8657a0c99f843bd34893  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-08-26_배출량 산정 방법 협의_회의록.md
+27932798b4f14848aae2b989c025319e11f61943ea18158804280b12a21636ea  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-09-02_재단 탄소중립 협력 프로그램 구상안.md
+e7a8a7dc666bafb00eb28dbdbbef9202b21d870a815f61836c3105c3bd5f7124  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-09-16_중간보고서 목차안.md
+54ef0551a89f279f7224fc051da3089d6d7e4e5aff139057b0f46d8ca0761d1a  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/2026-09-28_3차 실무회의_회의록.md
+9eaa0dc689516ef10bd4130fe5e697e3a809656f0265f570cf375a9c8c53f812  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/Home.md
+792fea164b27caa710599eaebad8959efd383439506844b5738c65de041ebac4  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-04-01_착수보고회 일정 조율.md
+6745f4cdf5dbb596251a5a736d506e54755236220f886f7597ab2f48ccdc6cc2  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-04-06_착수보고회 자료 사전 공유.md
+8bbe55e296c7993572282cd77189f2bb93d313f2cd31bc6dc5de1799b33f52c1  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-04-14_공공건물 12개소 목록·담당자 요청.md
+86ae6c14eb7b2c3e7a9e238032034730e122c6ca4bef786488bfd61e6648694b  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-04-18_공공건물 12개소 담당자 명단 확정.md
+8de5041414b3cdcd4e8d700af78621be5738337a601af3044303f0fce70fcb9c  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-04-28_2025년 에너지 사용량 원자료 제공 요청.md
+df5c7a433cd88acaea9e1b7ef8b0912b2570ef6eac214e72d66ea6dff9e8298b  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-05-02_2025년 에너지 사용량 원자료 1차 수령.md
+f00d3ff151f189293c8ae943e3fed495b7e3ac1e7cb766790448ba6696e498da  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-05-13_월별 누락분 보정 방법 문의.md
+4892cbc7956a4935276a55bc70175349d3cf137df23ed42af9f9b6510747aff7  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-05-20_월별 누락분 보정 결과 회신.md
+e45d6af55bb57599e3d21d4baf3f4bf9ebeb72f55f0ed364656311c08ebe1685  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-05-27_1차 현장실사 한빛에너지랩 동행 일정 조율.md
+7e14d5fb66574f22556910a1c3287ece9dd30ec84de3805df5b6351dcbcff060  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-06-02_1차 현장실사 대상 6개소 확정.md
+2a9ae8eb49b1d0f79866b8c5385e6b65e833c5dba4a7a18c5cf2796f21b2c416  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-06-10_실사 체크리스트 초안 공유.md
+c0068b275ddff16572d4fe6e781386633b83c6c27c8ce9b383b306626e3059e0  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-06-19_1차 실사 결과 공유.md
+054510145e868266e33973fe203ea4515bc31b64e78191c3bb52ca79c890c0f1  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-06-24_1차 실사 후속 자료 요청.md
+573108a37a598d89bd1944828497f6ca91b9fe510dd5a4f5f1bfd765285844c7  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-07-03_전력 배출계수 적용 기준 문의.md
+0544becfc226d08553bed7fd49654626394d788e045336b461d591cf991964d7  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-07-10_전력 배출계수 적용 기준 회신.md
+57546b5993f373f1f5597fe9690b1cb59105850c91cfe5a44519141fb6fcf9eb  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-07-16_중간보고 목차 협의.md
+8902603d2e786c7f00b081124056742930fb80abb89b63689908ef228cfa9102  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-07-22_건물에너지팀 설비 목록 회신.md
+ac0e12eb10c8f05b46f6a3de1667c0eb5d21246834b78eabb37ab121174c3004  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-07-29_재단 협력 프로그램 아이디어 요청.md
+d7e84c5e906eee7f302690124cae1ef1b980fcc61e958afd0b3f9a1adb38c99a  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-08-05_재단 협력 프로그램 아이디어 회신.md
+dd58c15abe48f5d2ad8a8b29f486652df0bc94574a636697d6fdf2145e49e0fb  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-08-12_2차 현장실사 일정 사전 조율.md
+1201434eee968d7a24bef37c0b4bfc80b600403a4ebe8e89f18e2ebde9287cd6  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-08-20_실사 체크리스트 보완 공유.md
+431986006a7ca82c824ae1910fb1707855fb27e78df8c3357f8746ed2d7c3545  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-08-27_배출량 산정 방법 사전 공유.md
+b3c3f35b6c46b595ad37f0bb8e32dca03c2eb7e62cad024216ef7d2b1d80f679  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-09-04_2차 현장실사(10.14~10.16) 일정 조율.md
+e03fff1f9c03c3887098c2b9213bf4ed875b25d31344bddf6a7572bb7855f737  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-09-11_공공건물 12개소 추가 자료 요청.md
+443303d146173c1780bfd749a88fde94c730f5f7f9a37829d35fdede6d224651  demo/brain/projects/2026년_그린시티재단_탄소중립 협력사업/mail/2026-09-22_기준 배출량 원자료 확정 사전 협의.md
+11320b911a7657048dac7b352b62e0d14e730b2608f481548795758fc1b236e1  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-05-07_교육 착수 협의_회의록.md
+8da71faedbc78c446ef63694f9e80dad568a6687ed92effec6369fe9a59c4a9a  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-05-08_교육 운영계획.md
+0fe95850d497e6f5359e4d120f2e48b1b101717c7f1e7bed5cf37ee2c87d7878  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-05-15_1회차 교재 목차(기초).md
+a0795e739b16328874e58bc44b3a82ba091dbc241d629c643a049c8200ed5512  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-06-24_1회차 결과 점검_회의록.md
+7194816b7f03f38c8b290593212e9c7e5299680dcc0865b6e12f8111e2e5e3d2  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-07-01_제품 탄소발자국 산정 실습 워크시트 개요.md
+637de60c78430889693d9beaabd12ae705d810a1772203380ac2100adbe60731  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-07-29_회원사 수준 진단 결과.md
+ffbca6d479af9928a3ebc4371b323d37efe36c062e2c4332204ad082e36ba5b4  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-08-19_2회차 결과 점검_회의록.md
+cc643662caf85bb9499901b7cb747051573d2c6482ed149c862028b4689af0fa  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-08-30_고객사 공급망 탄소 자료 요구 유형.md
+5ff42f4db6768594b72b5ccdaaeadcfd6fc70a8d1f871286246e11a17cff810c  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-09-22_3회차 결과 점검_회의록.md
+59fc70217bfa2144ee96759a2d2a3d69c22d7b64f7d830988e76e6b43de20b43  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/2026-09-24_회차별 만족도 결과.md
+1e1df3f4d0d7eb196a6df478baf865bf86cc92569189cac4cf06db6176523eb8  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/Home.md
+02b08b9b2188874901b9ddba4968b484d72f21c236df03a5586600b936496da2  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-05-02_교육 계약·일정 확정.md
+3ac422c6315b4e94e0b3d971dd63cbce641442c31f0d81d3bb819f7de3e5c9d0  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-05-06_교육 계약·일정 확정 후속.md
+1f417350cbd35c1e2dc6c67b15b1300169b708396d2aed4e25b180f806e66ddb  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-05-09_회원사 모집 안내문.md
+e66e2d43ec7c24d2bb591e8bf041082edbf48df29194e0898b6b3acf881f3362  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-05-12_회원사 모집 안내문 발송.md
+e5a504b14d97fcd747070cd541776a88602b089b49b30339e04ac577df29a5c2  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-05-16_회원사 모집 안내문 마감.md
+dd6eb9241745e2698e1db5201c748697178384db28c6fc26b3997ac765ed3bb7  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-05-21_1회차 출결 명단.md
+927dfd407947f3a1892243e80ce28fc05471226d609bce21ba187503ff6f4aca  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-05-23_1회차 출결 명단 보완.md
+9c0a5e2c85d3934011658c91461b14709d80f485b38cdafe875606f0e4c601a5  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-06-02_1회차 출결 및 만족도.md
+262c824c319a60903e7dbfb6e1c06bf5279228388a3e32eed65f44d4f9a09012  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-06-18_산정 실습 자료 요청.md
+e7fbb4b15e0e9bdd935ad474590193686477ee2a079d253eda0da56b201cdfeb  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-07-02_산정 실습 자료 요청 회수.md
+b06f2723edf6d1033160a21e50163debe5dea9b229806d565cfe6947a8a83fd9  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-07-10_산정 실습 자료 요청 마무리.md
+80c00078d46920fb0c2a00301cac6d3c105c64386462ca045aa9433b582ccace  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-07-17_1회차 출결 명단 후속 정산.md
+c89da0ff1d79fb2a8b4e00a2d124e0ca31edef916ae80ca5ce1807d5b62c6fa5  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-08-05_고객사 요구 사례 문의.md
+c413823ad473aefcf318c3495fb9f2ecc816f9b036598e22879706ecbd184002  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-08-12_만족도 결과 공유.md
+34963c6fecda1a5c324d8606d4571c642f75f62241097611f0b5eb94f44940da  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-08-28_고객사 요구 사례 문의 추가.md
+9941d909a490c5801b9e255e1141424444304478bf41657038152993560fe129  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-09-10_4회차 사례 발표 회원사 선정.md
+da7073be6f7fc6024275679f9eae270de8ef432fccb55ab1cab3eee20aa46555  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-09-19_만족도 결과 공유.md
+779d317fa6896aaaae86815ff4446e3aa57659ffb3f79ebbea593bdee32ac9fb  demo/brain/projects/2026년_한마루부품협회_공급망 탄소관리 교육/mail/2026-09-25_4회차 사례 발표 회원사 선정 후속.md
+bf919c9abf18de221e585ef36a15d546face831fb579af3fadf39bed7eeb2598  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-05_공모 사전 공고 요약.md
+13aef243d85fc9312a305117dd068f8f7d4f4baec5986f56625b68b31fb85b10  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-08_물결데이터 기술협의_회의록.md
+43f043982270db0d890af39ce8155a905470adf57200c8637675f80cb9357f3a  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-10_메콩델타 상수도 무수수량 현황 메모.md
+64950a982f1064cb1626bf9bb67695d36858231f9ac0b80bfae6faea460e1d25  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-14_누수 감지 센서 기술 비교.md
+b2cb1728c1aa92e954c71e1a6b3aef1c58fe81a8ed197cc9ed9e1cc1b0792494  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-15_DSW 화상 협의_회의록.md
+166a1481b2ad8ea283eb67030e400e90463e2ec85ddf0dd80211867bf40f9afa  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-21_실증 구역 후보 비교표.md
+6449024832b1cbee1f2a070c4f2fea28ab79f6db094ed1276dbda1ca10307b98  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-25_제안서 전략회의_회의록.md
+cdb5bb0007259586b7f0c6c00afced664bf42bf7d52e9b9dfdb31ea2f6333ac6  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-30_예산 초안 구성.md
+80e4b7ad70ef1674de4baef7bdf0bc83809abed436c558267a2c308156efc5aa  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-30_제안서 목차 검토_회의록.md
+994e7af3f150b4fdeaf68c3e9a087d2259e5eed26719767bc1bf06eb55f70bb6  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/2026-09-30_제안서 목차안.md
+e5d2d9df1cd6b78d9d9bd6cfbf6a07f4643ce92960889816472529d56cf5e55b  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/Home.md
+b884fe296e62dfec2c86b9d8a191278edf66a48bd3919f01fffe36e4f07b3b0d  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-05_공모 사전 공고 문의_제출자격.md
+bae0f988a15e4240174e68462851e8f7a200d87aab2cfc500f9491544acf7052  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-06_물결데이터 센서 사양_1차요청.md
+8d6020d7362f36977ac3f65ac3d2b538f181056019cdfba04b09a569012bfe4c  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-08_공모 사전 공고 문의_실증기간.md
+e5f54f3213d4ff45b8a992a0a984bb1f2e335551da341b7fc17de019cb631500  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-09_평가 배점 문의_기술부문.md
+9537da60698e69c676f847e3eb1b5199a1558ae307a954279850065c0a1664d8  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-10_물결데이터 센서 사양_견적수령.md
+3fb8c6083b23a413fa81e3262169715ca3d67a69664bd0c4b1f76a3469d7ba6b  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-11_DSW 실증 구역 후보_1차제안.md
+de59b0c89e98159a03b067bb2919a8c4bed5e5158c1b4850424dd3323b523db7  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-12_공모 사전 공고 문의_후속질의.md
+e5258555ec922d1f4a81019a79fc1aeb5d3ef9c0ba8a1b6c30e41bd1ff34bb3d  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-13_컨소시엄 역할 분담_업무분장.md
+a32b5050f1b6907e5d0bb566ae8454a8c293104ea17f9306432c3257cf497753  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-16_평가 배점 문의_현지협력.md
+10ff03f007c2ba2b5f8f0b5dc0370ccd1a1ba339643fb6ba88b968b707c01d07  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-17_현지 데이터 공유 범위_관망도.md
+7debff6cc88616913320b8224d4281c7e9f77f46f6ff2d7ee8c7b7b8f6d70fc9  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-18_물결데이터 센서 통신방식 확인.md
+dbc701850c11d7961b2509f75565efe14c2d72fa024f53c3104841a1d054f625  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-19_DSW 실증 구역 후보_현장자료요청.md
+7dea72be633f085112f3457b84b3a40ce7a2515f8ef3830f13da9edd45392f7a  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-20_컨소시엄 역할 분담_인력투입.md
+76ac92ae303a91151b5458cb78786d8799b29f02f8a56a5726cfb627072f4d5a  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-22_LOI 초안 교환_목차합의.md
+678700107a7289096cba41f1796cdba128003864a73f886c0f505d027a7568bf  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-24_현지 데이터 공유 범위_수압자료.md
+d9e14c754f64cd697198adf9e141cb24af07726e31b749cb03b6f07af7f9adb3  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-26_예산 초안 검토_장비비.md
+af9583c736643219b135c5feac37fffae29333d126d28257c119b45dc6b79a54  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-29_LOI 초안 교환_서명절차.md
+956872b1a5e7f6360b79a0472d7991c559827fd8842dcb88e5f978a395cb253b  demo/brain/projects/2027년_CWIP_스마트 물관리 해외실증 제안/mail/2026-09-29_예산 초안 검토_현지체재비.md
+9ffc425d3ac4458d9518abcd919a4c3d442067b3192ae0995ca4ed362854523e  templates/hwpx/internal_report_kr_v1.hwpx
+fc73213d89f21a6fdbd118b5762cf3ee3c1cc954b5874a92737cb8270fa0d435  templates/hwpx/internal_report_kr_v1.profile.json
+8a1c8bf21d734601434788efca0c42ecba9786f21a47d4fa909f6b87a1a17240  templates/hwpx/meeting_agenda_kr_v1.hwpx
+ea3ffe0ff05ab39ecac2d1825446cdf53452984b366906724c6776201a154db5  templates/hwpx/meeting_agenda_kr_v1.profile.json
+ddcac5820ed0e4f0aae6ba6fb4c5066dd5661a997d5f3173f00f00834fc22a35  templates/hwpx/meeting_public_kr_v3.hwpx
+44d44f6c75ce34fe4cd114eb63ef3392a159545a0550fa0231805e6215a6579a  templates/hwpx/meeting_public_kr_v3.profile.json

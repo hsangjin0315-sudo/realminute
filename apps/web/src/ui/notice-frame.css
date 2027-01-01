@@ -1,0 +1,78 @@
+.notice-frame {
+  --notice-accent: var(--c-fg-faint);
+  --notice-tint: var(--c-hover);
+  --notice-outline: var(--c-line-strong);
+  --color-background-card: var(--c-raised);
+  --color-border: var(--c-line-strong);
+  --color-on-warning-muted: var(--c-fg);
+  --color-on-info-muted: var(--c-fg);
+  --color-on-error-muted: var(--c-fg);
+  --notice-frame-border: 1px;
+  --notice-inner-radius: calc(var(--radius-md) - var(--notice-frame-border));
+  min-width: 0;
+  color: var(--c-fg);
+}
+
+.notice-frame[data-notice="warn"] {
+  --notice-accent: var(--c-warn);
+  --notice-tint: var(--c-warn-soft);
+}
+
+.notice-frame[data-notice="danger"] {
+  --notice-accent: var(--c-danger);
+  --notice-tint: color-mix(in srgb, var(--c-danger) 12%, var(--c-raised));
+}
+
+.notice-frame[data-notice="progress"] {
+  --notice-accent: var(--c-brand);
+  --notice-tint: var(--c-brand-soft);
+}
+
+.notice-frame:not([data-notice="neutral"]) {
+  --notice-outline: color-mix(in srgb, var(--notice-accent) 65%, transparent);
+}
+
+.notice-frame .astryx-banner-frame {
+  border: var(--notice-frame-border) solid var(--c-line-strong);
+  border-radius: var(--radius-md);
+}
+
+.notice-frame .astryx-banner {
+  border: 0;
+  border-radius: var(--notice-inner-radius);
+  background: color-mix(in srgb, var(--notice-accent) 25%, var(--c-raised));
+}
+
+.notice-frame .astryx-banner:has(+ .astryx-banner-content) {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.notice-frame .astryx-banner-content {
+  border: 0;
+  border-block-start: 1px solid var(--notice-outline);
+  border-radius: 0 0 var(--notice-inner-radius) var(--notice-inner-radius);
+}
+
+.notice-frame .astryx-banner-icon {
+  color: color-mix(in srgb, var(--notice-accent) 72%, var(--c-fg));
+}
+
+.notice-frame [data-notice-description] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  color: color-mix(in srgb, var(--c-fg-muted) 72%, var(--c-fg));
+}
+
+.notice-frame [data-notice-actions] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.notice-frame [data-notice-actions]:not(:first-child) {
+  margin-block-start: 0.75rem;
+}

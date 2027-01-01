@@ -1,0 +1,34 @@
+# RealMinute cloud intake. Copy this file outside the repository (or use `--config`) and fill in your own values.
+name = "realminute-intake"
+main = "src/index.ts"
+compatibility_date = "2026-09-01"
+# No *.workers.dev or preview address. Without a route or custom domain the Worker then has no address at all:
+# add one (`routes`, or in the dashboard), or set workers_dev = true to receive on *.workers.dev.
+workers_dev = false
+preview_urls = false
+
+[observability.logs]
+enabled = true
+invocation_logs = false
+
+# Pages the browser app is served from, comma-separated. Leave empty when the Worker shares the app's hostname.
+[vars]
+ALLOWED_ORIGINS = "https://minutes.example"
+PART_MAX_BYTES = "2097152"
+
+[[r2_buckets]]
+binding = "INTAKE"
+bucket_name = "realminute-intake"
+
+# Secrets (never in this file):
+#   wrangler secret put INTAKE_KEY_SECRET   same value as the host's MINUTES_INTAKE_KEY_SECRET
+#   wrangler secret put PULL_TOKEN          same value as the host's MINUTES_INTAKE_PULL_TOKEN
+
+# Optional: serve the meeting app when the meeting server is down. Build apps/web first (npm run build).
+# Route the Worker only to the page paths and /intake/* of the app's hostname, for example
+#   <host>/  <host>/meetings*  <host>/login*  <host>/static/app/*  <host>/intake/*
+# so API traffic keeps going straight to the server and does not count as Worker requests.
+[assets]
+directory = "../web/dist"
+binding = "ASSETS"
+run_worker_first = true

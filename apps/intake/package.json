@@ -1,0 +1,20 @@
+{
+  "name": "realminute-intake",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types --no-warnings --import ./src/node-timing-safe-equal.ts 'src/**/*.test.ts'",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20260927.1",
+    "@types/node": "22.20.4",
+    "typescript": "7.0.2",
+    "wrangler": "4.144.0"
+  },
+  "allowScripts": {
+    "workerd@1.20260926.1": true
+  }
+}

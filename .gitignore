@@ -1,0 +1,36 @@
+# dependencies and builds
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+# local configuration and secrets
+apps/ios/Config/Local.xcconfig
+xcuserdata/
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+credentials.json
+pc-identity.json
+# runtime data — real recordings, transcripts and minutes never belong here
+data/
+recordings/
+runs/
+*.log
+.DS_Store
+# personal tool settings
+.claude/settings.local.json
+
+# Autonomous harness scratch output (.agents/harness/)
+.rmh/
+.audit/
+# npx skills lock file (data-shaped; sources are listed in the PR that adds each skill)
+skills-lock.json

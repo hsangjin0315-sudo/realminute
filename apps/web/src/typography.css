@@ -1,0 +1,38 @@
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+
+:root {
+  --rm-font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  --rm-font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  --rm-size-avatar: 0.5rem;
+  --rm-size-count: 0.625rem;
+  --rm-size-small: 0.6875rem;
+  --rm-size-meter: 0.71875rem;
+  --rm-size-label: 0.75rem;
+  --rm-size-control: 0.8125rem;
+  --rm-size-body: 0.875rem;
+  --rm-size-reading: 0.9375rem;
+  --rm-size-section: 1rem;
+  --rm-size-timer: 1.125rem;
+  --rm-size-title: 1.375rem;
+  --rm-weight-label: 500;
+  --rm-weight-emphasis: 600;
+  --rm-weight-document-heading: 650;
+  --rm-leading-body: 1.55;
+  --rm-leading-reading: 1.75;
+}
+
+@utility type-title {
+  font-size: var(--rm-size-title);
+  font-weight: var(--rm-weight-emphasis);
+}
+
+@utility type-list-title {
+  font-size: var(--rm-size-control);
+  font-weight: var(--rm-weight-label);
+}
+
+@utility type-label {
+  font-size: var(--rm-size-label);
+  font-weight: var(--rm-weight-label);
+}

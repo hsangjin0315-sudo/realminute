@@ -12,7 +12,7 @@
     "@cloudflare/workers-types": "5.20260927.1",
     "@types/node": "22.20.4",
     "typescript": "7.0.2",
-    "wrangler": "4.144.0"
+    "wrangler": "4.177.0"
   },
   "allowScripts": {
     "workerd@1.20260926.1": true
